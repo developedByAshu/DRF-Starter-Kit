@@ -217,4 +217,6 @@ pip install -r requirements.txt
 -   **django-environ**: Ensure it is installed in your virtual environment and that your IDE uses the correct interpreter.
 -   **Windows Users**: If PostgreSQL commands fail, run the terminal as administrator.
 
+**Built with:** Django REST Framework, PostgreSQL, Docker
+
 _Last worked on in September 2024._

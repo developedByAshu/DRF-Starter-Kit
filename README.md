@@ -216,3 +216,5 @@ pip install -r requirements.txt
 -   **Environment Variables**: If issues arise, ensure your `.env` file is correctly loaded.
 -   **django-environ**: Ensure it is installed in your virtual environment and that your IDE uses the correct interpreter.
 -   **Windows Users**: If PostgreSQL commands fail, run the terminal as administrator.
+
+_Last worked on in September 2024._
